@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "business-strategy-france",
+  "description": "French business strategy assistant — from creation to growth and maintenance. 11 domains, role-adaptive responses.",
+  "owner": {
+    "name": "Amine Harrak",
+    "email": ""
+  },
+  "plugins": [
+    {
+      "name": "strategy-france",
+      "version": "1.0.0",
+      "source": "./plugins/strategy-france",
+      "category": "knowledge"
+    }
+  ]
+}
